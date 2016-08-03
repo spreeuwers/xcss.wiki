@@ -1,7 +1,13 @@
 # Welcome to my xcss wiki!
 
 XCSS is a simple framework for building WebApps.
-By adding more power to  css rules routing and styling become easier.
+By adding more power to css rules, routing and styling for an SPA become easier.
+Just add xcss to the head of your html page and add a stylesheet file.
+
+    <head>
+        <script src="../../xcss.js"></script>
+        <link rel="stylesheet" href="mystyle.css">
+    </head>
 
 The XCSS parses css files in the origin domain and adds functionality
 for extending and applying styles and adding events and routes.  

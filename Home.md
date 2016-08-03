@@ -24,3 +24,11 @@ XCSS also allows you to set a content for any selector. Normally this property  
 effective with the before or after pseudo selector, bur XCSS will detect and load the text or template
 into the innerHTML or value of the selected tags.  
 
+For routing you can for example write:
+
+    .MyButton ONCLICK btnClicked[id] {
+    }
+
+    #MyDiv WHEN btnClicked[id] {
+      content:'button clicked with id: $id';
+    }

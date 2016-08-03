@@ -17,4 +17,10 @@ You can for example write:
       content:'Hello world';
     }
 
+This will add a style rule at runtime with selector .RedHelloBox.
+The properties of .RedBox and .RedHellobox will be merged to create the extended rule.
+
+XCSS also allows you to set a content for any selector. Normally this property  is only
+effective with the before or after pseudo selector, bur XCSS will detect and load the text or template
+into the innerHTML or value of the selected tags.  
 

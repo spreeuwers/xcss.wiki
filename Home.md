@@ -5,7 +5,7 @@ By adding more power to css rules, routing and styling for an SPA become easier.
 Just add xcss to the head of your html page and add a stylesheet file.
 
     <head>
-        <script src="../../xcss.js"></script>
+        <script src="xcss.js"></script>
         <link rel="stylesheet" href="mystyle.css">
     </head>
 

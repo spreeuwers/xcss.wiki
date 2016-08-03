@@ -26,9 +26,10 @@ into the innerHTML or value of the selected tags.
 
 For routing you can for example write:
 
-    .MyButton ONCLICK btnClicked[id] {
+    button ONCLICK btnClicked[id] {
     }
 
     #MyDiv WHEN btnClicked[id] {
-      content:'button clicked with id: $id';
+      content:"`clicked on: ${state.id}`";
+      /* within double quote a js templatestring */
     }

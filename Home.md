@@ -1,4 +1,4 @@
-Welcome to the xcss wiki!
+# Welcome to the xcss wiki!
 
 XCSS is a simple framework for building WebApps.
 By adding more power to  css rules routing and styling become easier.

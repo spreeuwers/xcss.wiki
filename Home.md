@@ -2,7 +2,7 @@
 
 XCSS is a simple framework for building WebApps.
 By adding more power to css rules, routing and styling for an SPA become easier.
-Just add xcss to the head of your html page and add a stylesheet file.
+Just add the xcss.js script to the head of your html page and add a stylesheet file.
 
     <head>
         <script src="xcss.js"></script>
@@ -39,3 +39,28 @@ For routing you can for example write:
       content:"`clicked on: ${state.id}`";
       /* within double quote a js templatestring */
     }
+
+Using css frameworks like bootstrap the APPLIES keyword is added.
+The use of applies can shorten the needed html for bootstrap pages.
+For example:
+ 
+   <div class="row">
+    <div class="col-md-1">.col-md-1</div>
+    <div class="col-md-1">.col-md-1</div>
+    <div class="col-md-1">.col-md-1</div>
+    <div class="col-md-1">.col-md-1</div>
+   </div>
+
+Can be written as:
+ 
+   <div class="row">
+    <div>.col-md-1</div>
+    <div>.col-md-1</div>
+    <div>.col-md-1</div>
+   </div> 
+
+and a css rule:
+
+   div.row>div APPLIES col-md-1 {}
+
+This will add the class col-md-1 to all div children of all elements selected by div.row 

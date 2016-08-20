@@ -45,19 +45,19 @@ The use of applies can shorten the needed html for bootstrap pages.
 For example:
  
     <div class="row">
-     <div class="col-md-1"&gt;.col-md-1&lt;/div>
-     <div class="col-md-1"&gt;.col-md-1&lt;/div>
-     <div class="col-md-1"&gt;.col-md-1&lt;/div&gt;
-     <div class="col-md-1"&gt;.col-md-1&lt;/div&gt;
-    </div&gt;
+     <div class="col-md-1">.col-md-1</div>
+     <div class="col-md-1">.col-md-1</div>
+     <div class="col-md-1">.col-md-1</div>
+     <div class="col-md-1">.col-md-1</div>
+    </div>
 
 Can be written as:
  
-    &lt;div class="row"&gt;
-     &lt;div&gt;.col-md-1&lt;/div&gt;
-     &lt;div&gt;.col-md-1&lt;/div&gt;
-     &lt;div&gt;.col-md-1&lt;/div&gt;
-    &lt;/div&gt;
+     <div class="row">
+      <div>.col-md-1</div>
+      <div>.col-md-1</div>
+      <div>.col-md-1</div>
+     </div>
 
 and a css rule:
 

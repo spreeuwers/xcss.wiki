@@ -61,6 +61,6 @@ Can be written as:
 
 and a css rule:
 
-   div.row>div APPLIES col-md-1 {}
+      div.row>div APPLIES col-md-1 {}
 
 This will add the class col-md-1 to all div children of all elements selected by div.row 

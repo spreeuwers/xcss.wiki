@@ -44,12 +44,12 @@ For using css frameworks like bootstrap the APPLIES keyword is added.
 The use of applies can shorten the needed html for bootstrap pages.
 For example:
  
-   `<div class="row">`
-    `<div class="col-md-1">.col-md-1</div>`
-    `<div class="col-md-1">.col-md-1</div>`
-    `<div class="col-md-1">.col-md-1</div>`
-    `<div class="col-md-1">.col-md-1</div>`
-   `</div>`
+   <div class="row">
+    <div class="col-md-1">.col-md-1</div>
+    <div class="col-md-1">.col-md-1</div>
+    <div class="col-md-1">.col-md-1</div>
+    <div class="col-md-1">.col-md-1</div>
+   </div>
 
 Can be written as:
  

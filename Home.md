@@ -40,7 +40,7 @@ For routing you can for example write:
       /* within double quote a js templatestring */
     }
 
-Using css frameworks like bootstrap the APPLIES keyword is added.
+For using css frameworks like bootstrap the APPLIES keyword is added.
 The use of applies can shorten the needed html for bootstrap pages.
 For example:
  
